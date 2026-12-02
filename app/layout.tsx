@@ -17,8 +17,13 @@ const hindSiliguri = Hind_Siliguri({
 });
 
 export const metadata: Metadata = {
-  title: 'পাঠশালা — লাইব্রেরি ব্যবস্থাপনা',
+  title: 'তাহমিনা পাঠশালা — লাইব্রেরি ব্যবস্থাপনা',
   description: 'বাংলা বইয়ের নিজস্ব লাইব্রেরি ব্যবস্থাপনা সিস্টেম — বই, সদস্য ও বই বিতরণ ব্যবস্থাপনা',
+ icons: {
+    icon: '/favicon.jpg',
+    shortcut: '/favicon.jpg',
+    apple: '/favicon.jpg',
+  },
 };
 
 export default function RootLayout({

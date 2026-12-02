@@ -23,7 +23,7 @@ export default function Navbar() {
             <Library className="h-5 w-5" />
           </span>
           <span className="leading-tight">
-            <span className="block text-lg font-bold tracking-tight">পাঠশালা</span>
+            <span className="block text-lg font-bold tracking-tight"> তাহমিনা পাঠশালা</span>
             <span className="block text-[11px] text-muted-foreground">নিজস্ব লাইব্রেরি</span>
           </span>
         </Link>

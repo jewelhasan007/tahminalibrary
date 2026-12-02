@@ -7,6 +7,8 @@ import { getSupabase, formatDateBn, calcFine, type Book, type Member, type Loan 
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
+import LibraryCarousel from '@/components/library-carousel';
+import HeroImageCarousel from '@/components/hero-image-carousel';
 
 export default function DashboardPage() {
   const [books, setBooks] = useState<Book[]>([]);
@@ -56,23 +58,33 @@ export default function DashboardPage() {
 
   return (
     <div className="space-y-8">
-      <section className="rounded-2xl bg-gradient-to-br from-teal-900 via-teal-800 to-emerald-900 px-6 py-10 text-white shadow-lg sm:px-10">
-        <p className="text-sm font-medium text-teal-200">স্বাগতম</p>
-        <h1 className="mt-1 text-3xl font-bold tracking-tight sm:text-4xl">
-          পাঠশালা লাইব্রেরিতে
-        </h1>
-        <p className="mt-2 max-w-xl text-sm text-teal-100/90">
-          আপনার বাংলা বইয়ের সংগ্রহ, সদস্য ও বই বিতরণ এক জায়গা থেকে সহজে ব্যবস্থাপনা করুন।
-        </p>
-        <div className="mt-6 flex flex-wrap gap-3">
-          <Button asChild variant="secondary" className="bg-white text-teal-900 hover:bg-teal-50">
-            <Link href="/books"><BookOpen className="mr-2 h-4 w-4" />বইয়ের তালিকা</Link>
-          </Button>
-          <Button asChild variant="outline" className="border-white/40 bg-transparent text-white hover:bg-white/10 hover:text-white">
-            <Link href="/loans"><Repeat className="mr-2 h-4 w-4" />বই ইস্যু করুন</Link>
-          </Button>
-        </div>
-      </section>
+
+
+<section className="relative overflow-hidden rounded-2xl bg-gradient-to-br from-teal-900 via-teal-800 to-emerald-900 text-white shadow-lg">
+  {/* Left: text */}
+  <div className="relative z-10 px-6 py-8 sm:px-10 sm:py-10 lg:flex lg:min-h-[20rem] lg:w-1/2 lg:flex-col lg:justify-center">
+    <p className="text-sm font-medium text-teal-200">স্বাগতম</p>
+    <h1 className="mt-1 text-3xl font-bold tracking-tight sm:text-4xl">
+      পাঠশালা লাইব্রেরিতে
+    </h1>
+    <p className="mt-2 max-w-xl text-sm text-teal-100/90">
+      আপনার বাংলা বইয়ের সংগ্রহ, সদস্য ও বই বিতরণ এক জায়গা থেকে সহজে ব্যবস্থাপনা করুন।
+    </p>
+    <div className="mt-6 flex flex-wrap gap-3">
+      <Button asChild variant="secondary" className="bg-white text-teal-900 hover:bg-teal-50">
+        <Link href="/books"><BookOpen className="mr-2 h-4 w-4" />বইয়ের তালিকা</Link>
+      </Button>
+      <Button asChild variant="outline" className="border-white/40 bg-transparent text-white hover:bg-white/10 hover:text-white">
+        <Link href="/loans"><Repeat className="mr-2 h-4 w-4" />বই ইস্যু করুন</Link>
+      </Button>
+    </div>
+  </div>
+
+  {/* Right: auto-changing images, fading into the gradient */}
+  <HeroImageCarousel />
+</section>
+
+<LibraryCarousel />
 
       <section className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {stats.map(({ label, value, icon: Icon, sub, color }) => (
