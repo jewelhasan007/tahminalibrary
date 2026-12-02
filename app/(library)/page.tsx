@@ -65,7 +65,7 @@ export default function DashboardPage() {
   <div className="relative z-10 px-6 py-8 sm:px-10 sm:py-10 lg:flex lg:min-h-[20rem] lg:w-1/2 lg:flex-col lg:justify-center">
     <p className="text-sm font-medium text-teal-200">স্বাগতম</p>
     <h1 className="mt-1 text-3xl font-bold tracking-tight sm:text-4xl">
-      পাঠশালা লাইব্রেরিতে
+     তাহমিনা পাঠশালা লাইব্রেরিতে
     </h1>
     <p className="mt-2 max-w-xl text-sm text-teal-100/90">
       আপনার বাংলা বইয়ের সংগ্রহ, সদস্য ও বই বিতরণ এক জায়গা থেকে সহজে ব্যবস্থাপনা করুন।
